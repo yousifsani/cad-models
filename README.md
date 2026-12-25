@@ -1,29 +1,31 @@
 # CAD Models
 
-A collection of my CAD designs for robotics and mechatronics projects.
+My CAD designs for robotics and mechatronics projects.
 
-![Robot arm preview](images/preview.png)
+[![6-DOF robot arm with gripper](<robot-arm/Robot arm with gripper.png>)](robot-arm)
 
 ## Projects
-| Project | Software | Formats |
-|---------|----------|---------|
-| 6-DOF Robot Arm with Gripper | SolidWorks 2022 | SLDPRT, SLDASM, STEP, STL |
 
-## Folder Structure
-- `native/` – original CAD files (use Pack and Go so all parts are included)
-- `step/` – universal format, opens in any CAD software
-- `stl/` – ready for 3D printing
-- `images/` – renders and screenshots
+| Project | Made with | Formats |
+| --- | --- | --- |
+| [6-DOF robot arm with gripper](robot-arm) | SolidWorks 2022 | SLDASM, SLDPRT, STEP, STL |
 
-## Usage
-1. Download the repo with **Code → Download ZIP**.
-2. Open the STEP files in any CAD software, or open `native/Assem1.SLDASM` in SolidWorks 2022 or newer.
-3. Keep the files in their folders, or the assembly mates will break.
+For 19 more machines, see [yusyn-cad-files](https://github.com/yousifsani/yusyn-cad-files).
+
+## Which file do I need?
+
+| You want to | Use |
+| --- | --- |
+| Edit the design in SolidWorks 2022 or newer | The `.SLDASM` and `.SLDPRT` files |
+| Open it in another CAD program | The `.STEP` file in `step/` |
+| Print a part or view it in 3D here on GitHub | The `.stl` files in `stl/` |
+
+To download everything, choose **Code**, then **Download ZIP**. Keep the SolidWorks files in the same folder, or the assembly will not find its parts.
 
 ## License
-Released under the MIT License. Free to use and modify with credit.
+
+Released under the [MIT License](LICENSE). Free to use and modify with credit.
 
 ## Contact
-**Yousif Sani**
-- LinkedIn: [linkedin.com/in/yousif-sani](https://www.linkedin.com/in/yousif-sani/)
-- Email: jakhroyousif786@gmail.com
+
+**Yousif Sani**: [LinkedIn](https://www.linkedin.com/in/yousif-sani/) · [Portfolio and contact form](https://yousifsani.github.io/#contact)
