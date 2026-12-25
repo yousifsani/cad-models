@@ -2,7 +2,7 @@
 
 | Front | Rear |
 | --- | --- |
-| ![Robot arm, front view](<Robot arm with gripper.png>) | ![Robot arm, rear view](<Robot arm rear view.png>) |
+| ![Robot arm, front view](<Robot arm with gripper.png>) | ![Robot arm, rear view](<images/Rear view.png>) |
 
 Seven parts, from the base plate to the gripper. In the saved pose the arm measures 1335 × 1207 × 555 mm.
 
